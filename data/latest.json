@@ -1,19 +1,20 @@
 {
   "session": "siang",
-  "timestamp": "2026-12-09T12:35:18.375992+07:00",
+  "timestamp": "2026-12-09T12:40:00.180996+07:00",
   "date": "09 December 2026",
-  "time": "12:35 WIB",
+  "time": "12:40 WIB",
   "ihsg": {
-    "close": 5280.25,
-    "change_pct": -1.45,
-    "change_abs": -77.75,
+    "close": 5280.253,
+    "change_pct": -1.35,
+    "change_abs": -72.37,
     "high": 5352.221,
     "low": 5273.801,
-    "open": null,
+    "open": 5341.026,
     "volume": 0,
-    "market_open": false,
-    "market_state": "CLOSED",
-    "as_of": "09 Dec 2026 12:35 WIB"
+    "value": 0,
+    "market_open": true,
+    "market_state": "REGULAR",
+    "as_of": "09 Dec 2026 12:40 WIB"
   },
   "gainers": [
     {
@@ -57,12 +58,44 @@
       "value": 13779586600
     },
     {
+      "code": "WIDI",
+      "name": "PT Widiant Jaya Krenindo Tbk",
+      "price": 46,
+      "change_pct": 9.52,
+      "volume": 4856800,
+      "value": 223412800
+    },
+    {
+      "code": "PBRX",
+      "name": "PT Pan Brothers Tbk",
+      "price": 24,
+      "change_pct": 9.09,
+      "volume": 5968200,
+      "value": 143236800
+    },
+    {
+      "code": "PLAN",
+      "name": "PT Planet Properindo Jaya Tbk",
+      "price": 73,
+      "change_pct": 8.96,
+      "volume": 3255000,
+      "value": 237615000
+    },
+    {
       "code": "NASI",
       "name": "PT Wahana Inti Makmur Tbk",
       "price": 210,
       "change_pct": 7.69,
       "volume": 54601600,
       "value": 11466336000
+    },
+    {
+      "code": "VINS",
+      "name": "PT Victoria Insurance Tbk",
+      "price": 124,
+      "change_pct": 6.9,
+      "volume": 8887900,
+      "value": 1102099600
     },
     {
       "code": "STRK",
@@ -81,36 +114,68 @@
       "value": 481633600
     },
     {
+      "code": "MAXI",
+      "name": "PT Maxindo Karya Anugerah Tbk",
+      "price": 18,
+      "change_pct": 5.88,
+      "volume": 2398300,
+      "value": 43169400
+    },
+    {
+      "code": "MSIE",
+      "name": "PT Multisarana Intan Eduka Tbk",
+      "price": 110,
+      "change_pct": 5.77,
+      "volume": 6326600,
+      "value": 695926000
+    },
+    {
+      "code": "BBSS",
+      "name": "PT Bumi Benowo Sukses Sejahtera Tbk",
+      "price": 74,
+      "change_pct": 5.71,
+      "volume": 7273200,
+      "value": 538216800
+    },
+    {
+      "code": "BUDI",
+      "name": "PT Budi Starch & Sweetener Tbk",
+      "price": 212,
+      "change_pct": 4.95,
+      "volume": 814300,
+      "value": 172631600
+    },
+    {
+      "code": "BPTR",
+      "name": "PT Batavia Prosperindo Trans Tbk",
+      "price": 64,
+      "change_pct": 4.92,
+      "volume": 2119200,
+      "value": 135628800
+    },
+    {
+      "code": "NANO",
+      "name": "PT Nanotech Indonesia Global Tbk",
+      "price": 23,
+      "change_pct": 4.55,
+      "volume": 6283800,
+      "value": 144527400
+    },
+    {
+      "code": "UFOE",
+      "name": "PT Damai Sejahtera Abadi Tbk",
+      "price": 119,
+      "change_pct": 4.39,
+      "volume": 1761300,
+      "value": 209594700
+    },
+    {
       "code": "TOSK",
       "name": "PT Topindo Solusi Komunika Tbk",
       "price": 73,
       "change_pct": 4.29,
       "volume": 21699200,
       "value": 1584041600
-    },
-    {
-      "code": "AISA",
-      "name": "PT FKS Food Sejahtera Tbk Class A",
-      "price": 100,
-      "change_pct": 3.09,
-      "volume": 17809400,
-      "value": 1780940000
-    },
-    {
-      "code": "PICO",
-      "name": "PT Pelangi Indah Canindo Tbk",
-      "price": 144,
-      "change_pct": 2.86,
-      "volume": 22547900,
-      "value": 3246897600
-    },
-    {
-      "code": "HDFA",
-      "name": "PT Radana Bhaskara Finance Tbk",
-      "price": 80,
-      "change_pct": 2.56,
-      "volume": 16648400,
-      "value": 1331872000
     }
   ],
   "volume": [
@@ -448,7 +513,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 188,
+        "ara_price": 236,
+        "ara_dist": 25.5,
+        "ara_hit": false,
+        "sl": 179,
+        "target1": 196,
+        "target2": 236,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 25.5% ruang ke ARA Rp236. Entry Rp188, target Rp196, SL Rp179. Konfirmasi volume sebelum masuk.",
+        "value_b": 302.8,
+        "cat_count": 2
+      }
     },
     {
       "code": "BUMI",
@@ -460,7 +542,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 147,
+        "ara_price": 184,
+        "ara_dist": 29.6,
+        "ara_hit": false,
+        "sl": 135,
+        "target1": 148,
+        "target2": 184,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 29.6% ruang ke ARA Rp184. Entry Rp142, target Rp148, SL Rp135. Konfirmasi volume sebelum masuk.",
+        "value_b": 124.8,
+        "cat_count": 2
+      }
     },
     {
       "code": "BRMS",
@@ -472,7 +571,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 304,
+        "ara_price": 380,
+        "ara_dist": 31.0,
+        "ara_hit": false,
+        "sl": 276,
+        "target1": 302,
+        "target2": 380,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 31.0% ruang ke ARA Rp380. Entry Rp290, target Rp302, SL Rp276. Konfirmasi volume sebelum masuk.",
+        "value_b": 125.0,
+        "cat_count": 2
+      }
     },
     {
       "code": "DEWA",
@@ -484,7 +600,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 284,
+        "ara_price": 354,
+        "ara_dist": 29.2,
+        "ara_hit": false,
+        "sl": 260,
+        "target1": 284,
+        "target2": 354,
+        "rr": 0.7,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 29.2% ruang ke ARA Rp354. Entry Rp274, target Rp284, SL Rp260. Konfirmasi volume sebelum masuk.",
+        "value_b": 115.9,
+        "cat_count": 2
+      }
     },
     {
       "code": "BEKS",
@@ -496,7 +629,24 @@
       "categories": [
         "gainer",
         "volume"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 27,
+        "ara_price": 34,
+        "ara_dist": 9.7,
+        "ara_hit": false,
+        "sl": 29,
+        "target1": 32,
+        "target2": 34,
+        "rr": 0.5,
+        "risk": "Moderat",
+        "risk_cls": "risk-mod",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 9.7% ruang ke ARA Rp34. Entry Rp31, target Rp32, SL Rp29. Konfirmasi volume sebelum masuk.",
+        "value_b": 7.4,
+        "cat_count": 2
+      }
     },
     {
       "code": "PART",
@@ -558,7 +708,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 188,
+        "ara_price": 236,
+        "ara_dist": 25.5,
+        "ara_hit": false,
+        "sl": 179,
+        "target1": 196,
+        "target2": 236,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 25.5% ruang ke ARA Rp236. Entry Rp188, target Rp196, SL Rp179. Konfirmasi volume sebelum masuk.",
+        "value_b": 302.8,
+        "cat_count": 2
+      }
     },
     {
       "code": "BUMI",
@@ -570,7 +737,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 147,
+        "ara_price": 184,
+        "ara_dist": 29.6,
+        "ara_hit": false,
+        "sl": 135,
+        "target1": 148,
+        "target2": 184,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 29.6% ruang ke ARA Rp184. Entry Rp142, target Rp148, SL Rp135. Konfirmasi volume sebelum masuk.",
+        "value_b": 124.8,
+        "cat_count": 2
+      }
     },
     {
       "code": "BRMS",
@@ -582,7 +766,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 304,
+        "ara_price": 380,
+        "ara_dist": 31.0,
+        "ara_hit": false,
+        "sl": 276,
+        "target1": 302,
+        "target2": 380,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 31.0% ruang ke ARA Rp380. Entry Rp290, target Rp302, SL Rp276. Konfirmasi volume sebelum masuk.",
+        "value_b": 125.0,
+        "cat_count": 2
+      }
     },
     {
       "code": "DEWA",
@@ -594,7 +795,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 284,
+        "ara_price": 354,
+        "ara_dist": 29.2,
+        "ara_hit": false,
+        "sl": 260,
+        "target1": 284,
+        "target2": 354,
+        "rr": 0.7,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 29.2% ruang ke ARA Rp354. Entry Rp274, target Rp284, SL Rp260. Konfirmasi volume sebelum masuk.",
+        "value_b": 115.9,
+        "cat_count": 2
+      }
     },
     {
       "code": "BEKS",
@@ -606,112 +824,24 @@
       "categories": [
         "gainer",
         "volume"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 27,
+        "ara_price": 34,
+        "ara_dist": 9.7,
+        "ara_hit": false,
+        "sl": 29,
+        "target1": 32,
+        "target2": 34,
+        "rr": 0.5,
+        "risk": "Moderat",
+        "risk_cls": "risk-mod",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 9.7% ruang ke ARA Rp34. Entry Rp31, target Rp32, SL Rp29. Konfirmasi volume sebelum masuk.",
+        "value_b": 7.4,
+        "cat_count": 2
+      }
     }
-  ],
-  "analysis": {
-    "watchlist_notes": [
-      {
-        "code": "BUAT",
-        "name": "PT Bumi Atsiri Prima Tbk",
-        "price": 188,
-        "change": 0,
-        "volume": 1610378100,
-        "value": 302751082800,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 1.61B & nilai Rp302.75B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "BUMI",
-        "name": "PT Bumi Resources Tbk Class A",
-        "price": 142,
-        "change": -3.4,
-        "volume": 878718800,
-        "value": 124778069600,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 878.7M & nilai Rp124.78B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "BRMS",
-        "name": "PT Bumi Resources Minerals Tbk Class A",
-        "price": 290,
-        "change": -4.61,
-        "volume": 431097500,
-        "value": 125018275000,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 431.1M & nilai Rp125.02B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "DEWA",
-        "name": "PT Darma Henwa Tbk",
-        "price": 274,
-        "change": -3.52,
-        "volume": 423032200,
-        "value": 115910822800,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 423.0M & nilai Rp115.91B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "BEKS",
-        "name": "PT Bank Pembangunan Daerah Banten (Perseroda) Tbk Class A",
-        "price": 31,
-        "change": 14.81,
-        "volume": 238198600,
-        "value": 7384156600,
-        "cats": [
-          "gainer",
-          "volume"
-        ],
-        "reason": "Gain +14.8% dengan volume 238.2M — momentum kuat, liquid untuk scalp.",
-        "guidance": "Entry area Rp30 | Target Rp30 | Stop Rp30"
-      }
-    ],
-    "signals": [
-      {
-        "type": "info",
-        "icon": "📈",
-        "code": "BUAT",
-        "text": "Volume king hari ini: 1.61B shares — paling liquid untuk scalp."
-      }
-    ],
-    "warnings": [
-      {
-        "code": "KREN",
-        "change": -8.33,
-        "text": "Turun -8.3% — hindari untuk long, potensi tekanan berlanjut."
-      }
-    ],
-    "summary": {
-      "ihsg_close": 5280.25,
-      "ihsg_change": -1.45,
-      "ihsg_high": 5352.221,
-      "ihsg_low": 5273.801,
-      "day_range": 78.42,
-      "is_positive": false,
-      "is_month_end": false,
-      "session_label": "Sesi Siang",
-      "top_gainer": "PART",
-      "top_gainer_chg": 20.69,
-      "vol_king": "BUAT",
-      "vol_king_vol": "1.61B",
-      "triple_count": 0,
-      "intersection_count": 9
-    }
-  }
+  ]
 }
