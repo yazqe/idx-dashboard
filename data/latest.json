@@ -1,19 +1,20 @@
 {
   "session": "penutupan",
-  "timestamp": "2026-12-09T14:05:19.764038+07:00",
+  "timestamp": "2026-12-09T14:10:00.019079+07:00",
   "date": "09 December 2026",
-  "time": "14:05 WIB",
+  "time": "14:10 WIB",
   "ihsg": {
-    "close": 5279.69,
-    "change_pct": -1.46,
-    "change_abs": -78.31,
+    "close": 5275.09,
+    "change_pct": -1.45,
+    "change_abs": -77.53,
     "high": 5352.221,
     "low": 5272.026,
-    "open": null,
+    "open": 5341.026,
     "volume": 0,
-    "market_open": false,
-    "market_state": "CLOSED",
-    "as_of": "09 Dec 2026 14:05 WIB"
+    "value": 0,
+    "market_open": true,
+    "market_state": "REGULAR",
+    "as_of": "09 Dec 2026 14:10 WIB"
   },
   "gainers": [
     {
@@ -21,24 +22,32 @@
       "name": "PT Cipta Perdana Lancar Tbk",
       "price": 105,
       "change_pct": 20.69,
-      "volume": 223344800,
-      "value": 23451204000
+      "volume": 225009500,
+      "value": 23625997500
     },
     {
       "code": "VICO",
       "name": "PT Victoria Investama Tbk",
       "price": 150,
       "change_pct": 17.19,
-      "volume": 14101800,
-      "value": 2115270000
+      "volume": 14177500,
+      "value": 2126625000
     },
     {
       "code": "BEKS",
       "name": "PT Bank Pembangunan Daerah Banten (Perseroda) Tbk Class A",
-      "price": 31,
-      "change_pct": 14.81,
-      "volume": 247543000,
-      "value": 7673833000
+      "price": 30,
+      "change_pct": 11.11,
+      "volume": 247583400,
+      "value": 7427502000
+    },
+    {
+      "code": "TAXI",
+      "name": "PT Express Transindo Utama Tbk",
+      "price": 10,
+      "change_pct": 11.11,
+      "volume": 30277900,
+      "value": 302779000
     },
     {
       "code": "IDEA",
@@ -49,454 +58,603 @@
       "value": 13779586600
     },
     {
+      "code": "WIDI",
+      "name": "PT Widiant Jaya Krenindo Tbk",
+      "price": 46,
+      "change_pct": 9.52,
+      "volume": 4917800,
+      "value": 226218800
+    },
+    {
+      "code": "PLAN",
+      "name": "PT Planet Properindo Jaya Tbk",
+      "price": 73,
+      "change_pct": 8.96,
+      "volume": 7476300,
+      "value": 545769900
+    },
+    {
       "code": "NASI",
       "name": "PT Wahana Inti Makmur Tbk",
-      "price": 212,
-      "change_pct": 8.72,
-      "volume": 55480500,
-      "value": 11761866000
+      "price": 210,
+      "change_pct": 7.69,
+      "volume": 55788000,
+      "value": 11715480000
     },
     {
       "code": "STRK",
       "name": "PT Lovina Beach Brewery Tbk",
       "price": 94,
       "change_pct": 6.82,
-      "volume": 164371400,
-      "value": 15450911600
+      "volume": 169719000,
+      "value": 15953586000
+    },
+    {
+      "code": "IKAI",
+      "name": "PT Intikeramik Alamasri Industri Tbk",
+      "price": 17,
+      "change_pct": 6.25,
+      "volume": 4489400,
+      "value": 76319800
+    },
+    {
+      "code": "BUDI",
+      "name": "PT Budi Starch & Sweetener Tbk",
+      "price": 214,
+      "change_pct": 5.94,
+      "volume": 888100,
+      "value": 190053400
+    },
+    {
+      "code": "MAXI",
+      "name": "PT Maxindo Karya Anugerah Tbk",
+      "price": 18,
+      "change_pct": 5.88,
+      "volume": 2584600,
+      "value": 46522800
+    },
+    {
+      "code": "MSIE",
+      "name": "PT Multisarana Intan Eduka Tbk",
+      "price": 110,
+      "change_pct": 5.77,
+      "volume": 6941200,
+      "value": 763532000
+    },
+    {
+      "code": "VINS",
+      "name": "PT Victoria Insurance Tbk",
+      "price": 122,
+      "change_pct": 5.17,
+      "volume": 9069700,
+      "value": 1106503400
+    },
+    {
+      "code": "BPTR",
+      "name": "PT Batavia Prosperindo Trans Tbk",
+      "price": 64,
+      "change_pct": 4.92,
+      "volume": 2342700,
+      "value": 149932800
+    },
+    {
+      "code": "PBRX",
+      "name": "PT Pan Brothers Tbk",
+      "price": 23,
+      "change_pct": 4.55,
+      "volume": 6318100,
+      "value": 145316300
+    },
+    {
+      "code": "UFOE",
+      "name": "PT Damai Sejahtera Abadi Tbk",
+      "price": 119,
+      "change_pct": 4.39,
+      "volume": 1773200,
+      "value": 211010800
     },
     {
       "code": "TOSK",
       "name": "PT Topindo Solusi Komunika Tbk",
       "price": 73,
       "change_pct": 4.29,
-      "volume": 22688400,
-      "value": 1656253200
-    },
-    {
-      "code": "HOKI",
-      "name": "PT Buyung Poetra Sembada Tbk",
-      "price": 32,
-      "change_pct": 3.23,
-      "volume": 14922400,
-      "value": 477516800
-    },
-    {
-      "code": "PICO",
-      "name": "PT Pelangi Indah Canindo Tbk",
-      "price": 144,
-      "change_pct": 2.86,
-      "volume": 22773000,
-      "value": 3279312000
-    },
-    {
-      "code": "HDFA",
-      "name": "PT Radana Bhaskara Finance Tbk",
-      "price": 80,
-      "change_pct": 2.56,
-      "volume": 16878900,
-      "value": 1350312000
+      "volume": 22850400,
+      "value": 1668079200
     },
     {
       "code": "TGUK",
       "name": "PT Platinum Wahab Nusantara Tbk",
-      "price": 92,
-      "change_pct": 2.22,
-      "volume": 113896600,
-      "value": 10478487200
+      "price": 93,
+      "change_pct": 3.33,
+      "volume": 114053100,
+      "value": 10606938300
+    },
+    {
+      "code": "HELI",
+      "name": "PT Jaya Trishindo Tbk",
+      "price": 197,
+      "change_pct": 2.6,
+      "volume": 897900,
+      "value": 176886300
     }
   ],
   "volume": [
     {
       "code": "GOTO",
       "name": "PT GoTo Gojek Tokopedia Tbk",
-      "price": 26,
-      "change_pct": 0,
-      "volume": 3180618200,
-      "value": 82696073200
+      "price": 25,
+      "change_pct": -3.85,
+      "volume": 3261495100,
+      "value": 81537377500
     },
     {
       "code": "BUAT",
       "name": "PT Bumi Atsiri Prima Tbk",
-      "price": 190,
+      "price": 192,
       "change_pct": 0,
-      "volume": 1644252800,
-      "value": 312408032000
+      "volume": 1670966200,
+      "value": 320825510400
     },
     {
       "code": "BUMI",
       "name": "PT Bumi Resources Tbk Class A",
       "price": 140,
       "change_pct": -4.76,
-      "volume": 1049200500,
-      "value": 146888070000
-    },
-    {
-      "code": "BRMS",
-      "name": "PT Bumi Resources Minerals Tbk Class A",
-      "price": 286,
-      "change_pct": -5.92,
-      "volume": 478268500,
-      "value": 136784791000
+      "volume": 1053808900,
+      "value": 147533246000
     },
     {
       "code": "DEWA",
       "name": "PT Darma Henwa Tbk",
       "price": 270,
       "change_pct": -4.93,
-      "volume": 456366800,
-      "value": 123219036000
+      "volume": 507217400,
+      "value": 136948698000
+    },
+    {
+      "code": "BRMS",
+      "name": "PT Bumi Resources Minerals Tbk Class A",
+      "price": 286,
+      "change_pct": -5.92,
+      "volume": 479884800,
+      "value": 137247052800
     },
     {
       "code": "KOTA",
       "name": "PT DMS Propertindo Tbk",
       "price": 65,
       "change_pct": -5.8,
-      "volume": 247804600,
-      "value": 16107299000
+      "volume": 250882700,
+      "value": 16307375500
     },
     {
       "code": "BEKS",
       "name": "PT Bank Pembangunan Daerah Banten (Perseroda) Tbk Class A",
-      "price": 31,
-      "change_pct": 14.81,
-      "volume": 247543000,
-      "value": 7673833000
+      "price": 30,
+      "change_pct": 11.11,
+      "volume": 247583400,
+      "value": 7427502000
     },
     {
       "code": "PART",
       "name": "PT Cipta Perdana Lancar Tbk",
       "price": 105,
       "change_pct": 20.69,
-      "volume": 223344800,
-      "value": 23451204000
+      "volume": 225009500,
+      "value": 23625997500
     },
     {
       "code": "STRK",
       "name": "PT Lovina Beach Brewery Tbk",
-      "price": 94,
-      "change_pct": 6.82,
-      "volume": 164371400,
-      "value": 15450911600
+      "price": 93,
+      "change_pct": 5.68,
+      "volume": 170865600,
+      "value": 15890500800
     },
     {
       "code": "BNBR",
       "name": "PT Bakrie & Brothers Tbk Class A",
-      "price": 42,
-      "change_pct": -6.67,
-      "volume": 162294100,
-      "value": 6816352200
+      "price": 43,
+      "change_pct": -4.44,
+      "volume": 162664400,
+      "value": 6990639000
     },
     {
       "code": "BRPT",
       "name": "PT Barito Pacific Tbk",
-      "price": 660,
-      "change_pct": -4.35,
-      "volume": 155233200,
-      "value": 102453912000
+      "price": 655,
+      "change_pct": -5.07,
+      "volume": 156987500,
+      "value": 102826812500
     },
     {
       "code": "KREN",
       "name": "PT Quantum Clovera Investama Tbk",
-      "price": 11,
-      "change_pct": -8.33,
-      "volume": 147474700,
-      "value": 1622221700
-    },
-    {
-      "code": "DOID",
-      "name": "PT BUMA Internasional Grup Tbk",
-      "price": 172,
-      "change_pct": -6.52,
-      "volume": 145429600,
-      "value": 25013891200
+      "price": 12,
+      "change_pct": 0,
+      "volume": 147479100,
+      "value": 1769749200
     },
     {
       "code": "BIPI",
       "name": "PT Astrindo Nusantara Infrastruktur Tbk",
       "price": 83,
       "change_pct": -5.68,
-      "volume": 131568800,
-      "value": 10920210400
+      "volume": 147401600,
+      "value": 12234332800
+    },
+    {
+      "code": "DOID",
+      "name": "PT BUMA Internasional Grup Tbk",
+      "price": 172,
+      "change_pct": -6.52,
+      "volume": 145430500,
+      "value": 25014046000
     },
     {
       "code": "WMPP",
       "name": "PT Widodo Makmur Perkasa Tbk",
       "price": 18,
       "change_pct": -5.26,
-      "volume": 129125800,
-      "value": 2324264400
+      "volume": 129143400,
+      "value": 2324581200
     },
     {
       "code": "TGUK",
       "name": "PT Platinum Wahab Nusantara Tbk",
-      "price": 92,
-      "change_pct": 2.22,
-      "volume": 113896600,
-      "value": 10478487200
+      "price": 93,
+      "change_pct": 3.33,
+      "volume": 114053100,
+      "value": 10606938300
     },
     {
       "code": "MBMA",
       "name": "PT Merdeka Battery Materials Tbk",
       "price": 382,
       "change_pct": -3.54,
-      "volume": 110449100,
-      "value": 42191556200
+      "volume": 111785700,
+      "value": 42702137400
     },
     {
       "code": "EMTK",
       "name": "PT Elang Mahkota Teknologi Tbk",
-      "price": 254,
-      "change_pct": -5.22,
-      "volume": 95977700,
-      "value": 24378335800
+      "price": 252,
+      "change_pct": -5.97,
+      "volume": 96022700,
+      "value": 24197720400
     },
     {
       "code": "HRME",
       "name": "PT Menteng Heritage Realty Tbk",
       "price": 52,
       "change_pct": 0,
-      "volume": 93904700,
-      "value": 4883044400
+      "volume": 94276200,
+      "value": 4902040000
     },
     {
       "code": "BUVA",
       "name": "PT Bukit Uluwatu Villa Tbk",
       "price": 288,
       "change_pct": -5.88,
-      "volume": 85580600,
-      "value": 24647212800
+      "volume": 86338300,
+      "value": 24865430400
     }
   ],
   "value": [
     {
       "code": "BUAT",
       "name": "PT Bumi Atsiri Prima Tbk",
-      "price": 190,
+      "price": 193,
       "change_pct": 0,
-      "volume": 1644252800,
-      "value": 312408032000
+      "volume": 1670852900,
+      "value": 322474609700
     },
     {
       "code": "BBCA",
       "name": "PT Bank Central Asia Tbk",
       "price": 5950,
       "change_pct": -1.65,
-      "volume": 41641500,
-      "value": 247766925000
+      "volume": 41976600,
+      "value": 249760770000
     },
     {
       "code": "BBRI",
       "name": "PT Bank Rakyat Indonesia (Persero) Tbk Class B",
       "price": 3010,
       "change_pct": -0.33,
-      "volume": 63689700,
-      "value": 191705997000
+      "volume": 64216900,
+      "value": 193292869000
     },
     {
       "code": "BMRI",
       "name": "PT Bank Mandiri (Persero) Tbk",
       "price": 3930,
       "change_pct": -0.76,
-      "volume": 38693100,
-      "value": 152063883000
+      "volume": 39415800,
+      "value": 154904094000
     },
     {
       "code": "BUMI",
       "name": "PT Bumi Resources Tbk Class A",
       "price": 140,
       "change_pct": -4.76,
-      "volume": 1049200500,
-      "value": 146888070000
+      "volume": 1053808900,
+      "value": 147533246000
     },
     {
       "code": "BRMS",
       "name": "PT Bumi Resources Minerals Tbk Class A",
       "price": 286,
       "change_pct": -5.92,
-      "volume": 478268500,
-      "value": 136784791000
+      "volume": 479884800,
+      "value": 137247052800
     },
     {
       "code": "DEWA",
       "name": "PT Darma Henwa Tbk",
       "price": 270,
       "change_pct": -4.93,
-      "volume": 456366800,
-      "value": 123219036000
+      "volume": 507217400,
+      "value": 136948698000
     },
     {
       "code": "BRPT",
       "name": "PT Barito Pacific Tbk",
-      "price": 660,
-      "change_pct": -4.35,
-      "volume": 155233200,
-      "value": 102453912000
+      "price": 655,
+      "change_pct": -5.07,
+      "volume": 156987500,
+      "value": 102826812500
     },
     {
       "code": "TLKM",
       "name": "PT Telkom Indonesia (Persero) Tbk Class B",
-      "price": 2110,
-      "change_pct": 0,
-      "volume": 45393600,
-      "value": 95780496000
+      "price": 2120,
+      "change_pct": 0.47,
+      "volume": 45980000,
+      "value": 97477600000
     },
     {
       "code": "ASII",
       "name": "PT Astra International Tbk",
-      "price": 5575,
-      "change_pct": -1.76,
-      "volume": 16529400,
-      "value": 92151405000
+      "price": 5550,
+      "change_pct": -2.2,
+      "volume": 16818700,
+      "value": 93343785000
     },
     {
       "code": "GOTO",
       "name": "PT GoTo Gojek Tokopedia Tbk",
-      "price": 26,
-      "change_pct": 0,
-      "volume": 3180618200,
-      "value": 82696073200
+      "price": 25,
+      "change_pct": -3.85,
+      "volume": 3261495100,
+      "value": 81537377500
     },
     {
       "code": "AADI",
       "name": "Pt Adaro Andalan Indonesia Tbk",
       "price": 9150,
       "change_pct": -2.92,
-      "volume": 7416900,
-      "value": 67864635000
+      "volume": 7516100,
+      "value": 68772315000
     },
     {
       "code": "BREN",
       "name": "PT Barito Renewables Energy Tbk",
       "price": 2710,
       "change_pct": -1.09,
-      "volume": 22546200,
-      "value": 61100202000
+      "volume": 22729100,
+      "value": 61595861000
     },
     {
       "code": "ENRG",
       "name": "PT Energi Mega Persada Tbk",
-      "price": 645,
-      "change_pct": -4.44,
-      "volume": 77455900,
-      "value": 49959055500
+      "price": 640,
+      "change_pct": -5.19,
+      "volume": 77558600,
+      "value": 49637504000
     },
     {
       "code": "ANTM",
       "name": "PT ANTAM (Persero) Tbk",
       "price": 2760,
       "change_pct": 0,
-      "volume": 17331700,
-      "value": 47835492000
+      "volume": 17394400,
+      "value": 48008544000
     },
     {
       "code": "AMMN",
       "name": "PT Amman Mineral Internasional Tbk",
       "price": 3690,
       "change_pct": 0,
-      "volume": 11916900,
-      "value": 43973361000
+      "volume": 11989000,
+      "value": 44239410000
     },
     {
       "code": "MBMA",
       "name": "PT Merdeka Battery Materials Tbk",
-      "price": 382,
-      "change_pct": -3.54,
-      "volume": 110449100,
-      "value": 42191556200
-    },
-    {
-      "code": "TINS",
-      "name": "PT TIMAH (Persero) Tbk",
-      "price": 3160,
-      "change_pct": -2.17,
-      "volume": 12909400,
-      "value": 40793704000
+      "price": 384,
+      "change_pct": -3.03,
+      "volume": 111784000,
+      "value": 42925056000
     },
     {
       "code": "TPIA",
       "name": "PT Chandra Asri Pacific Tbk",
       "price": 1245,
       "change_pct": -4.6,
-      "volume": 32072900,
-      "value": 39930760500
+      "volume": 33742700,
+      "value": 42009661500
     },
     {
-      "code": "SGER",
-      "name": "PT Sumber Global Energy Tbk",
-      "price": 605,
-      "change_pct": -2.42,
-      "volume": 56309700,
-      "value": 34067368500
+      "code": "TINS",
+      "name": "PT TIMAH (Persero) Tbk",
+      "price": 3160,
+      "change_pct": -2.17,
+      "volume": 13031400,
+      "value": 41179224000
+    },
+    {
+      "code": "SINI",
+      "name": "PT Singaraja Putra Tbk",
+      "price": 8575,
+      "change_pct": -6.03,
+      "volume": 4053700,
+      "value": 34760477500
     }
   ],
   "intersection": [
     {
       "code": "GOTO",
       "name": "PT GoTo Gojek Tokopedia Tbk",
-      "price": 26,
-      "change_pct": 0,
-      "volume": 3180618200,
-      "value": 82696073200,
+      "price": 25,
+      "change_pct": -3.85,
+      "volume": 3261495100,
+      "value": 81537377500,
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 26,
+        "ara_price": 33,
+        "ara_dist": 32.0,
+        "ara_hit": false,
+        "sl": 24,
+        "target1": 26,
+        "target2": 33,
+        "rr": 1.0,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 32.0% ruang ke ARA Rp33. Entry Rp25, target Rp26, SL Rp24. Konfirmasi volume sebelum masuk.",
+        "value_b": 81.5,
+        "cat_count": 2
+      }
     },
     {
       "code": "BUAT",
       "name": "PT Bumi Atsiri Prima Tbk",
-      "price": 190,
+      "price": 192,
       "change_pct": 0,
-      "volume": 1644252800,
-      "value": 312408032000,
+      "volume": 1670966200,
+      "value": 320825510400,
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 192,
+        "ara_price": 240,
+        "ara_dist": 25.0,
+        "ara_hit": false,
+        "sl": 182,
+        "target1": 200,
+        "target2": 240,
+        "rr": 0.8,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 25.0% ruang ke ARA Rp240. Entry Rp192, target Rp200, SL Rp182. Konfirmasi volume sebelum masuk.",
+        "value_b": 320.8,
+        "cat_count": 2
+      }
     },
     {
       "code": "BUMI",
       "name": "PT Bumi Resources Tbk Class A",
       "price": 140,
       "change_pct": -4.76,
-      "volume": 1049200500,
-      "value": 146888070000,
+      "volume": 1053808900,
+      "value": 147533246000,
       "categories": [
         "volume",
         "value"
-      ]
-    },
-    {
-      "code": "BRMS",
-      "name": "PT Bumi Resources Minerals Tbk Class A",
-      "price": 286,
-      "change_pct": -5.92,
-      "volume": 478268500,
-      "value": 136784791000,
-      "categories": [
-        "volume",
-        "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 147,
+        "ara_price": 184,
+        "ara_dist": 31.4,
+        "ara_hit": false,
+        "sl": 133,
+        "target1": 146,
+        "target2": 184,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 31.4% ruang ke ARA Rp184. Entry Rp140, target Rp146, SL Rp133. Konfirmasi volume sebelum masuk.",
+        "value_b": 147.5,
+        "cat_count": 2
+      }
     },
     {
       "code": "DEWA",
       "name": "PT Darma Henwa Tbk",
       "price": 270,
       "change_pct": -4.93,
-      "volume": 456366800,
-      "value": 123219036000,
+      "volume": 507217400,
+      "value": 136948698000,
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 284,
+        "ara_price": 356,
+        "ara_dist": 31.9,
+        "ara_hit": false,
+        "sl": 256,
+        "target1": 280,
+        "target2": 356,
+        "rr": 0.7,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 31.9% ruang ke ARA Rp356. Entry Rp270, target Rp280, SL Rp256. Konfirmasi volume sebelum masuk.",
+        "value_b": 136.9,
+        "cat_count": 2
+      }
+    },
+    {
+      "code": "BRMS",
+      "name": "PT Bumi Resources Minerals Tbk Class A",
+      "price": 286,
+      "change_pct": -5.92,
+      "volume": 479884800,
+      "value": 137247052800,
+      "categories": [
+        "volume",
+        "value"
+      ],
+      "analysis": {
+        "prev_close": 304,
+        "ara_price": 380,
+        "ara_dist": 32.9,
+        "ara_hit": false,
+        "sl": 272,
+        "target1": 298,
+        "target2": 380,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 32.9% ruang ke ARA Rp380. Entry Rp286, target Rp298, SL Rp272. Konfirmasi volume sebelum masuk.",
+        "value_b": 137.2,
+        "cat_count": 2
+      }
     },
     {
       "code": "BEKS",
       "name": "PT Bank Pembangunan Daerah Banten (Perseroda) Tbk Class A",
-      "price": 31,
-      "change_pct": 14.81,
-      "volume": 247543000,
-      "value": 7673833000,
+      "price": 30,
+      "change_pct": 11.11,
+      "volume": 247583400,
+      "value": 7427502000,
       "categories": [
         "gainer",
         "volume"
@@ -507,8 +665,8 @@
       "name": "PT Cipta Perdana Lancar Tbk",
       "price": 105,
       "change_pct": 20.69,
-      "volume": 223344800,
-      "value": 23451204000,
+      "volume": 225009500,
+      "value": 23625997500,
       "categories": [
         "gainer",
         "volume"
@@ -519,8 +677,8 @@
       "name": "PT Lovina Beach Brewery Tbk",
       "price": 94,
       "change_pct": 6.82,
-      "volume": 164371400,
-      "value": 15450911600,
+      "volume": 169719000,
+      "value": 15953586000,
       "categories": [
         "gainer",
         "volume"
@@ -529,10 +687,10 @@
     {
       "code": "BRPT",
       "name": "PT Barito Pacific Tbk",
-      "price": 660,
-      "change_pct": -4.35,
-      "volume": 155233200,
-      "value": 102453912000,
+      "price": 655,
+      "change_pct": -5.07,
+      "volume": 156987500,
+      "value": 102826812500,
       "categories": [
         "volume",
         "value"
@@ -541,10 +699,10 @@
     {
       "code": "TGUK",
       "name": "PT Platinum Wahab Nusantara Tbk",
-      "price": 92,
-      "change_pct": 2.22,
-      "volume": 113896600,
-      "value": 10478487200,
+      "price": 93,
+      "change_pct": 3.33,
+      "volume": 114053100,
+      "value": 10606938300,
       "categories": [
         "gainer",
         "volume"
@@ -555,8 +713,8 @@
       "name": "PT Merdeka Battery Materials Tbk",
       "price": 382,
       "change_pct": -3.54,
-      "volume": 110449100,
-      "value": 42191556200,
+      "volume": 111785700,
+      "value": 42702137400,
       "categories": [
         "volume",
         "value"
@@ -567,167 +725,147 @@
     {
       "code": "GOTO",
       "name": "PT GoTo Gojek Tokopedia Tbk",
-      "price": 26,
-      "change_pct": 0,
-      "volume": 3180618200,
-      "value": 82696073200,
+      "price": 25,
+      "change_pct": -3.85,
+      "volume": 3261495100,
+      "value": 81537377500,
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 26,
+        "ara_price": 33,
+        "ara_dist": 32.0,
+        "ara_hit": false,
+        "sl": 24,
+        "target1": 26,
+        "target2": 33,
+        "rr": 1.0,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 32.0% ruang ke ARA Rp33. Entry Rp25, target Rp26, SL Rp24. Konfirmasi volume sebelum masuk.",
+        "value_b": 81.5,
+        "cat_count": 2
+      }
     },
     {
       "code": "BUAT",
       "name": "PT Bumi Atsiri Prima Tbk",
-      "price": 190,
+      "price": 192,
       "change_pct": 0,
-      "volume": 1644252800,
-      "value": 312408032000,
+      "volume": 1670966200,
+      "value": 320825510400,
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 192,
+        "ara_price": 240,
+        "ara_dist": 25.0,
+        "ara_hit": false,
+        "sl": 182,
+        "target1": 200,
+        "target2": 240,
+        "rr": 0.8,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 25.0% ruang ke ARA Rp240. Entry Rp192, target Rp200, SL Rp182. Konfirmasi volume sebelum masuk.",
+        "value_b": 320.8,
+        "cat_count": 2
+      }
     },
     {
       "code": "BUMI",
       "name": "PT Bumi Resources Tbk Class A",
       "price": 140,
       "change_pct": -4.76,
-      "volume": 1049200500,
-      "value": 146888070000,
+      "volume": 1053808900,
+      "value": 147533246000,
       "categories": [
         "volume",
         "value"
-      ]
-    },
-    {
-      "code": "BRMS",
-      "name": "PT Bumi Resources Minerals Tbk Class A",
-      "price": 286,
-      "change_pct": -5.92,
-      "volume": 478268500,
-      "value": 136784791000,
-      "categories": [
-        "volume",
-        "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 147,
+        "ara_price": 184,
+        "ara_dist": 31.4,
+        "ara_hit": false,
+        "sl": 133,
+        "target1": 146,
+        "target2": 184,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 31.4% ruang ke ARA Rp184. Entry Rp140, target Rp146, SL Rp133. Konfirmasi volume sebelum masuk.",
+        "value_b": 147.5,
+        "cat_count": 2
+      }
     },
     {
       "code": "DEWA",
       "name": "PT Darma Henwa Tbk",
       "price": 270,
       "change_pct": -4.93,
-      "volume": 456366800,
-      "value": 123219036000,
+      "volume": 507217400,
+      "value": 136948698000,
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 284,
+        "ara_price": 356,
+        "ara_dist": 31.9,
+        "ara_hit": false,
+        "sl": 256,
+        "target1": 280,
+        "target2": 356,
+        "rr": 0.7,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 31.9% ruang ke ARA Rp356. Entry Rp270, target Rp280, SL Rp256. Konfirmasi volume sebelum masuk.",
+        "value_b": 136.9,
+        "cat_count": 2
+      }
+    },
+    {
+      "code": "BRMS",
+      "name": "PT Bumi Resources Minerals Tbk Class A",
+      "price": 286,
+      "change_pct": -5.92,
+      "volume": 479884800,
+      "value": 137247052800,
+      "categories": [
+        "volume",
+        "value"
+      ],
+      "analysis": {
+        "prev_close": 304,
+        "ara_price": 380,
+        "ara_dist": 32.9,
+        "ara_hit": false,
+        "sl": 272,
+        "target1": 298,
+        "target2": 380,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 32.9% ruang ke ARA Rp380. Entry Rp286, target Rp298, SL Rp272. Konfirmasi volume sebelum masuk.",
+        "value_b": 137.2,
+        "cat_count": 2
+      }
     }
-  ],
-  "analysis": {
-    "watchlist_notes": [
-      {
-        "code": "GOTO",
-        "name": "PT GoTo Gojek Tokopedia Tbk",
-        "price": 26,
-        "change": 0,
-        "volume": 3180618200,
-        "value": 82696073200,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 3.18B & nilai Rp82.70B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "BUAT",
-        "name": "PT Bumi Atsiri Prima Tbk",
-        "price": 190,
-        "change": 0,
-        "volume": 1644252800,
-        "value": 312408032000,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 1.64B & nilai Rp312.41B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "BUMI",
-        "name": "PT Bumi Resources Tbk Class A",
-        "price": 140,
-        "change": -4.76,
-        "volume": 1049200500,
-        "value": 146888070000,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 1.05B & nilai Rp146.89B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "BRMS",
-        "name": "PT Bumi Resources Minerals Tbk Class A",
-        "price": 286,
-        "change": -5.92,
-        "volume": 478268500,
-        "value": 136784791000,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 478.3M & nilai Rp136.78B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "DEWA",
-        "name": "PT Darma Henwa Tbk",
-        "price": 270,
-        "change": -4.93,
-        "volume": 456366800,
-        "value": 123219036000,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 456.4M & nilai Rp123.22B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      }
-    ],
-    "signals": [
-      {
-        "type": "info",
-        "icon": "📈",
-        "code": "GOTO",
-        "text": "Volume king hari ini: 3.18B shares — paling liquid untuk scalp."
-      }
-    ],
-    "warnings": [
-      {
-        "code": "KREN",
-        "change": -8.33,
-        "text": "Turun -8.3% — hindari untuk long, potensi tekanan berlanjut."
-      }
-    ],
-    "summary": {
-      "ihsg_close": 5279.69,
-      "ihsg_change": -1.46,
-      "ihsg_high": 5352.221,
-      "ihsg_low": 5272.026,
-      "day_range": 80.19,
-      "is_positive": false,
-      "is_month_end": false,
-      "session_label": "Menjelang Penutupan",
-      "top_gainer": "PART",
-      "top_gainer_chg": 20.69,
-      "vol_king": "GOTO",
-      "vol_king_vol": "3.18B",
-      "triple_count": 0,
-      "intersection_count": 11
-    }
-  }
+  ]
 }
