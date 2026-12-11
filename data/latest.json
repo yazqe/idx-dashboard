@@ -1,19 +1,20 @@
 {
   "session": "penutupan",
-  "timestamp": "2026-12-11T14:05:15.464195+07:00",
+  "timestamp": "2026-12-11T14:10:00.129625+07:00",
   "date": "11 December 2026",
-  "time": "14:05 WIB",
+  "time": "14:10 WIB",
   "ihsg": {
-    "close": 5219.97,
-    "change_pct": -0.81,
-    "change_abs": -42.63,
+    "close": 5219.973,
+    "change_pct": -1.74,
+    "change_abs": -92.38,
     "high": 5277.771,
     "low": 5202.101,
-    "open": null,
+    "open": 5272.483,
     "volume": 0,
-    "market_open": false,
-    "market_state": "CLOSED",
-    "as_of": "11 Dec 2026 14:05 WIB"
+    "value": 0,
+    "market_open": true,
+    "market_state": "REGULAR",
+    "as_of": "11 Dec 2026 14:10 WIB"
   },
   "gainers": [
     {
@@ -57,6 +58,14 @@
       "value": 44378577000
     },
     {
+      "code": "DEPO",
+      "name": "PT Caturkarda Depo Bangunan Tbk",
+      "price": 208,
+      "change_pct": 10.64,
+      "volume": 3715500,
+      "value": 772824000
+    },
+    {
       "code": "WIDI",
       "name": "PT Widiant Jaya Krenindo Tbk",
       "price": 55,
@@ -97,6 +106,14 @@
       "value": 52799099000
     },
     {
+      "code": "MIRA",
+      "name": "PT Mitra International Resources Tbk",
+      "price": 17,
+      "change_pct": 6.25,
+      "volume": 2268400,
+      "value": 38562800
+    },
+    {
       "code": "ATLA",
       "name": "PT Atlantis Subsea Indonesia Tbk",
       "price": 17,
@@ -121,6 +138,14 @@
       "value": 11864529600
     },
     {
+      "code": "RUNS",
+      "name": "PT Global Sukses Solusi Tbk",
+      "price": 79,
+      "change_pct": 5.33,
+      "volume": 4352700,
+      "value": 343863300
+    },
+    {
       "code": "PACK",
       "name": "PT Abadi Nusantara Hijau Investama Tbk",
       "price": 318,
@@ -137,20 +162,20 @@
       "value": 285371100
     },
     {
-      "code": "ASPR",
-      "name": "PT Asia Pramulia Tbk",
-      "price": 226,
-      "change_pct": 3.67,
-      "volume": 17995300,
-      "value": 4066937800
+      "code": "SPRE",
+      "name": "PT Soraya Berjaya Indonesia Tbk",
+      "price": 86,
+      "change_pct": 4.88,
+      "volume": 572900,
+      "value": 49269400
     },
     {
-      "code": "CYBR",
-      "name": "PT ITSEC Asia Tbk",
-      "price": 346,
-      "change_pct": 2.98,
-      "volume": 15672800,
-      "value": 5422788800
+      "code": "TCPI",
+      "name": "PT Transcoal Pacific",
+      "price": 1355,
+      "change_pct": 4.23,
+      "volume": 932600,
+      "value": 1263673000
     }
   ],
   "volume": [
@@ -489,7 +514,24 @@
         "gainer",
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 302,
+        "ara_price": 378,
+        "ara_dist": 18.9,
+        "ara_hit": false,
+        "sl": 302,
+        "target1": 330,
+        "target2": 378,
+        "rr": 0.8,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Triple Intersection",
+        "signal": "BUY",
+        "tip": "Setup terkuat — triple intersection, 18.9% ruang ke ARA Rp378. Entry area sekarang, target 1 Rp330 · target 2 Rp378. SL Rp302 · R/R 0.8x.",
+        "value_b": 77.9,
+        "cat_count": 3
+      }
     },
     {
       "code": "DOID",
@@ -502,7 +544,24 @@
         "gainer",
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 167,
+        "ara_price": 208,
+        "ara_dist": 12.4,
+        "ara_hit": false,
+        "sl": 176,
+        "target1": 192,
+        "target2": 208,
+        "rr": 0.8,
+        "risk": "Moderat",
+        "risk_cls": "risk-mod",
+        "pattern": "Triple Intersection",
+        "signal": "BUY",
+        "tip": "Setup terkuat — triple intersection, 12.4% ruang ke ARA Rp208. Entry area sekarang, target 1 Rp192 · target 2 Rp208. SL Rp176 · R/R 0.8x.",
+        "value_b": 44.4,
+        "cat_count": 3
+      }
     },
     {
       "code": "ASLI",
@@ -515,7 +574,24 @@
         "gainer",
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 216,
+        "ara_price": 270,
+        "ara_dist": 17.4,
+        "ara_hit": false,
+        "sl": 218,
+        "target1": 240,
+        "target2": 270,
+        "rr": 0.8,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Triple Intersection",
+        "signal": "BUY",
+        "tip": "Setup terkuat — triple intersection, 17.4% ruang ke ARA Rp270. Entry area sekarang, target 1 Rp240 · target 2 Rp270. SL Rp218 · R/R 0.8x.",
+        "value_b": 52.8,
+        "cat_count": 3
+      }
     },
     {
       "code": "BUMI",
@@ -527,7 +603,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 144,
+        "ara_price": 180,
+        "ara_dist": 27.7,
+        "ara_hit": false,
+        "sl": 134,
+        "target1": 147,
+        "target2": 180,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 27.7% ruang ke ARA Rp180. Entry Rp141, target Rp147, SL Rp134. Konfirmasi volume sebelum masuk.",
+        "value_b": 128.7,
+        "cat_count": 2
+      }
     },
     {
       "code": "BRMS",
@@ -539,7 +632,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 288,
+        "ara_price": 360,
+        "ara_dist": 33.3,
+        "ara_hit": false,
+        "sl": 256,
+        "target1": 280,
+        "target2": 360,
+        "rr": 0.7,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 33.3% ruang ke ARA Rp360. Entry Rp270, target Rp280, SL Rp256. Konfirmasi volume sebelum masuk.",
+        "value_b": 180.9,
+        "cat_count": 2
+      }
     },
     {
       "code": "DEWA",
@@ -650,7 +760,24 @@
         "gainer",
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 302,
+        "ara_price": 378,
+        "ara_dist": 18.9,
+        "ara_hit": false,
+        "sl": 302,
+        "target1": 330,
+        "target2": 378,
+        "rr": 0.8,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Triple Intersection",
+        "signal": "BUY",
+        "tip": "Setup terkuat — triple intersection, 18.9% ruang ke ARA Rp378. Entry area sekarang, target 1 Rp330 · target 2 Rp378. SL Rp302 · R/R 0.8x.",
+        "value_b": 77.9,
+        "cat_count": 3
+      }
     },
     {
       "code": "DOID",
@@ -663,7 +790,24 @@
         "gainer",
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 167,
+        "ara_price": 208,
+        "ara_dist": 12.4,
+        "ara_hit": false,
+        "sl": 176,
+        "target1": 192,
+        "target2": 208,
+        "rr": 0.8,
+        "risk": "Moderat",
+        "risk_cls": "risk-mod",
+        "pattern": "Triple Intersection",
+        "signal": "BUY",
+        "tip": "Setup terkuat — triple intersection, 12.4% ruang ke ARA Rp208. Entry area sekarang, target 1 Rp192 · target 2 Rp208. SL Rp176 · R/R 0.8x.",
+        "value_b": 44.4,
+        "cat_count": 3
+      }
     },
     {
       "code": "ASLI",
@@ -676,7 +820,24 @@
         "gainer",
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 216,
+        "ara_price": 270,
+        "ara_dist": 17.4,
+        "ara_hit": false,
+        "sl": 218,
+        "target1": 240,
+        "target2": 270,
+        "rr": 0.8,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Triple Intersection",
+        "signal": "BUY",
+        "tip": "Setup terkuat — triple intersection, 17.4% ruang ke ARA Rp270. Entry area sekarang, target 1 Rp240 · target 2 Rp270. SL Rp218 · R/R 0.8x.",
+        "value_b": 52.8,
+        "cat_count": 3
+      }
     },
     {
       "code": "BUMI",
@@ -688,7 +849,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 144,
+        "ara_price": 180,
+        "ara_dist": 27.7,
+        "ara_hit": false,
+        "sl": 134,
+        "target1": 147,
+        "target2": 180,
+        "rr": 0.9,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 27.7% ruang ke ARA Rp180. Entry Rp141, target Rp147, SL Rp134. Konfirmasi volume sebelum masuk.",
+        "value_b": 128.7,
+        "cat_count": 2
+      }
     },
     {
       "code": "BRMS",
@@ -700,133 +878,24 @@
       "categories": [
         "volume",
         "value"
-      ]
+      ],
+      "analysis": {
+        "prev_close": 288,
+        "ara_price": 360,
+        "ara_dist": 33.3,
+        "ara_hit": false,
+        "sl": 256,
+        "target1": 280,
+        "target2": 360,
+        "rr": 0.7,
+        "risk": "Rendah",
+        "risk_cls": "risk-low",
+        "pattern": "Double Intersection",
+        "signal": "WATCH",
+        "tip": "Double intersection, 33.3% ruang ke ARA Rp360. Entry Rp270, target Rp280, SL Rp256. Konfirmasi volume sebelum masuk.",
+        "value_b": 180.9,
+        "cat_count": 2
+      }
     }
-  ],
-  "analysis": {
-    "watchlist_notes": [
-      {
-        "code": "PACK",
-        "name": "PT Abadi Nusantara Hijau Investama Tbk",
-        "price": 318,
-        "change": 5.3,
-        "volume": 244946800,
-        "value": 77893082400,
-        "cats": [
-          "gainer",
-          "volume",
-          "value"
-        ],
-        "reason": "Triple intersection (Gainer + Volume + Value). Vol 244.9M sangat liquid. Momentum terkuat hari ini.",
-        "guidance": "Entry area Rp305 | Target Rp331 | Stop Rp296"
-      },
-      {
-        "code": "DOID",
-        "name": "PT BUMA Internasional Grup Tbk",
-        "price": 185,
-        "change": 10.78,
-        "volume": 239884200,
-        "value": 44378577000,
-        "cats": [
-          "gainer",
-          "volume",
-          "value"
-        ],
-        "reason": "Triple intersection (Gainer + Volume + Value). Vol 239.9M sangat liquid. Momentum terkuat hari ini.",
-        "guidance": "Entry area Rp178 | Target Rp192 | Stop Rp172"
-      },
-      {
-        "code": "ASLI",
-        "name": "PT Asri Karya Lestari Tbk",
-        "price": 230,
-        "change": 6.48,
-        "volume": 229561300,
-        "value": 52799099000,
-        "cats": [
-          "gainer",
-          "volume",
-          "value"
-        ],
-        "reason": "Triple intersection (Gainer + Volume + Value). Vol 229.6M sangat liquid. Momentum terkuat hari ini.",
-        "guidance": "Entry area Rp221 | Target Rp239 | Stop Rp214"
-      },
-      {
-        "code": "BUMI",
-        "name": "PT Bumi Resources Tbk Class A",
-        "price": 141,
-        "change": -2.08,
-        "volume": 912515900,
-        "value": 128664741900,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 912.5M & nilai Rp128.66B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      },
-      {
-        "code": "BRMS",
-        "name": "PT Bumi Resources Minerals Tbk Class A",
-        "price": 270,
-        "change": -6.25,
-        "volume": 670121400,
-        "value": 180932778000,
-        "cats": [
-          "volume",
-          "value"
-        ],
-        "reason": "Volume 670.1M & nilai Rp180.93B — paling liquid, spread kecil.",
-        "guidance": "Pantau open besok untuk konfirmasi arah."
-      }
-    ],
-    "signals": [
-      {
-        "type": "bullish",
-        "icon": "🔥",
-        "code": "PACK",
-        "text": "Triple intersection — masuk Gainer + Volume + Value sekaligus. Sinyal terkuat."
-      },
-      {
-        "type": "bullish",
-        "icon": "🔥",
-        "code": "DOID",
-        "text": "Triple intersection — masuk Gainer + Volume + Value sekaligus. Sinyal terkuat."
-      },
-      {
-        "type": "bullish",
-        "icon": "🔥",
-        "code": "ASLI",
-        "text": "Triple intersection — masuk Gainer + Volume + Value sekaligus. Sinyal terkuat."
-      },
-      {
-        "type": "info",
-        "icon": "📈",
-        "code": "BUMI",
-        "text": "Volume king hari ini: 912.5M shares — paling liquid untuk scalp."
-      }
-    ],
-    "warnings": [
-      {
-        "code": "TAXI",
-        "change": -11.11,
-        "text": "Turun -11.1% — hindari untuk long, potensi tekanan berlanjut."
-      }
-    ],
-    "summary": {
-      "ihsg_close": 5219.97,
-      "ihsg_change": -0.81,
-      "ihsg_high": 5277.771,
-      "ihsg_low": 5202.101,
-      "day_range": 75.67,
-      "is_positive": false,
-      "is_month_end": false,
-      "session_label": "Menjelang Penutupan",
-      "top_gainer": "GRIA",
-      "top_gainer_chg": 29.46,
-      "vol_king": "BUMI",
-      "vol_king_vol": "912.5M",
-      "triple_count": 3,
-      "intersection_count": 13
-    }
-  }
+  ]
 }
