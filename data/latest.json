@@ -1,19 +1,18 @@
 {
   "session": "penutupan",
-  "timestamp": "2026-12-23T15:35:00.126890+07:00",
+  "timestamp": "2026-12-23T15:35:24.556215+07:00",
   "date": "23 December 2026",
   "time": "15:35 WIB",
   "ihsg": {
-    "close": 5199.257,
-    "change_pct": 0.25,
-    "change_abs": 12.81,
+    "close": 5198.4,
+    "change_pct": 0.13,
+    "change_abs": 6.9,
     "high": 5241.207,
     "low": 5193.711,
-    "open": 5197.614,
+    "open": null,
     "volume": 0,
-    "value": 0,
-    "market_open": true,
-    "market_state": "REGULAR",
+    "market_open": false,
+    "market_state": "CLOSED",
     "as_of": "23 Dec 2026 15:35 WIB"
   },
   "gainers": [
@@ -40,22 +39,6 @@
       "change_pct": 21.21,
       "volume": 41058600,
       "value": 4927032000
-    },
-    {
-      "code": "TRUK",
-      "name": "PT Guna Timur Raya Tbk",
-      "price": 6125,
-      "change_pct": 18.36,
-      "volume": 1419300,
-      "value": 8693212500
-    },
-    {
-      "code": "PKPK",
-      "name": "PT Paragon Karya Perkasa Tbk",
-      "price": 6975,
-      "change_pct": 15.77,
-      "volume": 4341500,
-      "value": 30281962500
     },
     {
       "code": "BAPI",
@@ -98,14 +81,6 @@
       "value": 11390841000
     },
     {
-      "code": "INPS",
-      "name": "PT Indah Prakasa Sentosa Tbk",
-      "price": 1320,
-      "change_pct": 10,
-      "volume": 1470700,
-      "value": 1941324000
-    },
-    {
       "code": "WIDI",
       "name": "PT Widiant Jaya Krenindo Tbk",
       "price": 55,
@@ -130,30 +105,6 @@
       "value": 15734358500
     },
     {
-      "code": "FLMC",
-      "name": "PT Falmaco Nonwoven Industri Tbk",
-      "price": 96,
-      "change_pct": 9.09,
-      "volume": 5207300,
-      "value": 499900800
-    },
-    {
-      "code": "YOII",
-      "name": "PT Asuransi Digital Bersama Tbk",
-      "price": 58,
-      "change_pct": 7.41,
-      "volume": 1858000,
-      "value": 107764000
-    },
-    {
-      "code": "MIRA",
-      "name": "PT Mitra International Resources Tbk",
-      "price": 16,
-      "change_pct": 6.67,
-      "volume": 854400,
-      "value": 13670400
-    },
-    {
       "code": "PTRO",
       "name": "PT Petrosea Tbk",
       "price": 2500,
@@ -162,20 +113,52 @@
       "value": 260876250000
     },
     {
-      "code": "TAMU",
-      "name": "PT Pelayaran Tamarin Samudra Tbk",
-      "price": 17,
-      "change_pct": 6.25,
-      "volume": 3820200,
-      "value": 64943400
+      "code": "CLEO",
+      "name": "PT Sariguna Primatirta Tbk",
+      "price": 324,
+      "change_pct": 5.88,
+      "volume": 16261000,
+      "value": 5268564000
     },
     {
-      "code": "SINI",
-      "name": "PT Singaraja Putra Tbk",
-      "price": 9100,
-      "change_pct": 6.12,
-      "volume": 7990900,
-      "value": 72717190000
+      "code": "AREA",
+      "name": "PT Dunia Virtual Online Tbk",
+      "price": 159,
+      "change_pct": 5.3,
+      "volume": 14243300,
+      "value": 2264684700
+    },
+    {
+      "code": "RATU",
+      "name": "PT Raharja Energi Cepu Tbk",
+      "price": 3770,
+      "change_pct": 4.72,
+      "volume": 36069500,
+      "value": 135982015000
+    },
+    {
+      "code": "PSKT",
+      "name": "PT Red Planet Indonesia Tbk",
+      "price": 234,
+      "change_pct": 4.46,
+      "volume": 12227400,
+      "value": 2861211600
+    },
+    {
+      "code": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "price": 25,
+      "change_pct": 4.17,
+      "volume": 1397425200,
+      "value": 34935630000
+    },
+    {
+      "code": "STRK",
+      "name": "PT Lovina Beach Brewery Tbk",
+      "price": 75,
+      "change_pct": 4.17,
+      "volume": 50046600,
+      "value": 3753495000
     }
   ],
   "volume": [
@@ -514,24 +497,19 @@
         "gainer",
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 2350,
-        "ara_price": 2940,
-        "ara_dist": 17.6,
-        "ara_hit": false,
-        "sl": 2380,
-        "target1": 2600,
-        "target2": 2940,
-        "rr": 0.8,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Triple Intersection",
-        "signal": "BUY",
-        "tip": "Setup terkuat — triple intersection, 17.6% ruang ke ARA Rp2,940. Entry area sekarang, target 1 Rp2,600 · target 2 Rp2,940. SL Rp2,380 · R/R 0.8x.",
-        "value_b": 260.9,
-        "cat_count": 3
-      }
+      ]
+    },
+    {
+      "code": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "price": 25,
+      "change_pct": 4.17,
+      "volume": 1397425200,
+      "value": 34935630000,
+      "categories": [
+        "gainer",
+        "volume"
+      ]
     },
     {
       "code": "BUMI",
@@ -543,24 +521,7 @@
       "categories": [
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 129,
-        "ara_price": 161,
-        "ara_dist": 25.8,
-        "ara_hit": false,
-        "sl": 122,
-        "target1": 133,
-        "target2": 161,
-        "rr": 0.8,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Double Intersection",
-        "signal": "WATCH",
-        "tip": "Double intersection, 25.8% ruang ke ARA Rp161. Entry Rp128, target Rp133, SL Rp122. Konfirmasi volume sebelum masuk.",
-        "value_b": 83.7,
-        "cat_count": 2
-      }
+      ]
     },
     {
       "code": "BRMS",
@@ -572,24 +533,7 @@
       "categories": [
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 236,
-        "ara_price": 296,
-        "ara_dist": 26.5,
-        "ara_hit": false,
-        "sl": 222,
-        "target1": 244,
-        "target2": 296,
-        "rr": 0.8,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Double Intersection",
-        "signal": "WATCH",
-        "tip": "Double intersection, 26.5% ruang ke ARA Rp296. Entry Rp234, target Rp244, SL Rp222. Konfirmasi volume sebelum masuk.",
-        "value_b": 123.8,
-        "cat_count": 2
-      }
+      ]
     },
     {
       "code": "PACK",
@@ -601,24 +545,7 @@
       "categories": [
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 264,
-        "ara_price": 330,
-        "ara_dist": 38.7,
-        "ara_hit": false,
-        "sl": 226,
-        "target1": 248,
-        "target2": 330,
-        "rr": 0.8,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Double Intersection",
-        "signal": "WATCH",
-        "tip": "Double intersection, 38.7% ruang ke ARA Rp330. Entry Rp238, target Rp248, SL Rp226. Konfirmasi volume sebelum masuk.",
-        "value_b": 92.2,
-        "cat_count": 2
-      }
+      ]
     },
     {
       "code": "BRPT",
@@ -630,24 +557,7 @@
       "categories": [
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 700,
-        "ara_price": 875,
-        "ara_dist": 29.6,
-        "ara_hit": false,
-        "sl": 640,
-        "target1": 700,
-        "target2": 875,
-        "rr": 0.7,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Double Intersection",
-        "signal": "WATCH",
-        "tip": "Double intersection, 29.6% ruang ke ARA Rp875. Entry Rp675, target Rp700, SL Rp640. Konfirmasi volume sebelum masuk.",
-        "value_b": 257.9,
-        "cat_count": 2
-      }
+      ]
     },
     {
       "code": "WIDI",
@@ -710,12 +620,12 @@
       ]
     },
     {
-      "code": "SINI",
-      "name": "PT Singaraja Putra Tbk",
-      "price": 9100,
-      "change_pct": 6.12,
-      "volume": 7990900,
-      "value": 72717190000,
+      "code": "RATU",
+      "name": "PT Raharja Energi Cepu Tbk",
+      "price": 3770,
+      "change_pct": 4.72,
+      "volume": 36069500,
+      "value": 135982015000,
       "categories": [
         "gainer",
         "value"
@@ -734,24 +644,19 @@
         "gainer",
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 2350,
-        "ara_price": 2940,
-        "ara_dist": 17.6,
-        "ara_hit": false,
-        "sl": 2380,
-        "target1": 2600,
-        "target2": 2940,
-        "rr": 0.8,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Triple Intersection",
-        "signal": "BUY",
-        "tip": "Setup terkuat — triple intersection, 17.6% ruang ke ARA Rp2,940. Entry area sekarang, target 1 Rp2,600 · target 2 Rp2,940. SL Rp2,380 · R/R 0.8x.",
-        "value_b": 260.9,
-        "cat_count": 3
-      }
+      ]
+    },
+    {
+      "code": "GOTO",
+      "name": "PT GoTo Gojek Tokopedia Tbk",
+      "price": 25,
+      "change_pct": 4.17,
+      "volume": 1397425200,
+      "value": 34935630000,
+      "categories": [
+        "gainer",
+        "volume"
+      ]
     },
     {
       "code": "BUMI",
@@ -763,24 +668,7 @@
       "categories": [
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 129,
-        "ara_price": 161,
-        "ara_dist": 25.8,
-        "ara_hit": false,
-        "sl": 122,
-        "target1": 133,
-        "target2": 161,
-        "rr": 0.8,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Double Intersection",
-        "signal": "WATCH",
-        "tip": "Double intersection, 25.8% ruang ke ARA Rp161. Entry Rp128, target Rp133, SL Rp122. Konfirmasi volume sebelum masuk.",
-        "value_b": 83.7,
-        "cat_count": 2
-      }
+      ]
     },
     {
       "code": "BRMS",
@@ -792,24 +680,7 @@
       "categories": [
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 236,
-        "ara_price": 296,
-        "ara_dist": 26.5,
-        "ara_hit": false,
-        "sl": 222,
-        "target1": 244,
-        "target2": 296,
-        "rr": 0.8,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Double Intersection",
-        "signal": "WATCH",
-        "tip": "Double intersection, 26.5% ruang ke ARA Rp296. Entry Rp234, target Rp244, SL Rp222. Konfirmasi volume sebelum masuk.",
-        "value_b": 123.8,
-        "cat_count": 2
-      }
+      ]
     },
     {
       "code": "PACK",
@@ -821,53 +692,124 @@
       "categories": [
         "volume",
         "value"
-      ],
-      "analysis": {
-        "prev_close": 264,
-        "ara_price": 330,
-        "ara_dist": 38.7,
-        "ara_hit": false,
-        "sl": 226,
-        "target1": 248,
-        "target2": 330,
-        "rr": 0.8,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Double Intersection",
-        "signal": "WATCH",
-        "tip": "Double intersection, 38.7% ruang ke ARA Rp330. Entry Rp238, target Rp248, SL Rp226. Konfirmasi volume sebelum masuk.",
-        "value_b": 92.2,
-        "cat_count": 2
-      }
-    },
-    {
-      "code": "BRPT",
-      "name": "PT Barito Pacific Tbk",
-      "price": 675,
-      "change_pct": -3.57,
-      "volume": 382087500,
-      "value": 257909062500,
-      "categories": [
-        "volume",
-        "value"
-      ],
-      "analysis": {
-        "prev_close": 700,
-        "ara_price": 875,
-        "ara_dist": 29.6,
-        "ara_hit": false,
-        "sl": 640,
-        "target1": 700,
-        "target2": 875,
-        "rr": 0.7,
-        "risk": "Rendah",
-        "risk_cls": "risk-low",
-        "pattern": "Double Intersection",
-        "signal": "WATCH",
-        "tip": "Double intersection, 29.6% ruang ke ARA Rp875. Entry Rp675, target Rp700, SL Rp640. Konfirmasi volume sebelum masuk.",
-        "value_b": 257.9,
-        "cat_count": 2
-      }
+      ]
     }
-  ]
+  ],
+  "analysis": {
+    "watchlist_notes": [
+      {
+        "code": "PTRO",
+        "name": "PT Petrosea Tbk",
+        "price": 2500,
+        "change": 6.38,
+        "volume": 104350500,
+        "value": 260876250000,
+        "cats": [
+          "gainer",
+          "volume",
+          "value"
+        ],
+        "reason": "Triple intersection (Gainer + Volume + Value). Vol 104.4M sangat liquid. Momentum terkuat hari ini.",
+        "guidance": "Entry area Rp2,400 | Target Rp2,600 | Stop Rp2,325"
+      },
+      {
+        "code": "GOTO",
+        "name": "PT GoTo Gojek Tokopedia Tbk",
+        "price": 25,
+        "change": 4.17,
+        "volume": 1397425200,
+        "value": 34935630000,
+        "cats": [
+          "gainer",
+          "volume"
+        ],
+        "reason": "Gain +4.2% dengan volume 1.40B — momentum kuat, liquid untuk scalp.",
+        "guidance": "Entry area Rp25 | Target Rp25 | Stop Rp25"
+      },
+      {
+        "code": "BUMI",
+        "name": "PT Bumi Resources Tbk Class A",
+        "price": 128,
+        "change": -0.78,
+        "volume": 653756900,
+        "value": 83680883200,
+        "cats": [
+          "volume",
+          "value"
+        ],
+        "reason": "Volume 653.8M & nilai Rp83.68B — paling liquid, spread kecil.",
+        "guidance": "Pantau open besok untuk konfirmasi arah."
+      },
+      {
+        "code": "BRMS",
+        "name": "PT Bumi Resources Minerals Tbk Class A",
+        "price": 234,
+        "change": -0.85,
+        "volume": 529163300,
+        "value": 123824212200,
+        "cats": [
+          "volume",
+          "value"
+        ],
+        "reason": "Volume 529.2M & nilai Rp123.82B — paling liquid, spread kecil.",
+        "guidance": "Pantau open besok untuk konfirmasi arah."
+      },
+      {
+        "code": "PACK",
+        "name": "PT Abadi Nusantara Hijau Investama Tbk",
+        "price": 238,
+        "change": -9.85,
+        "volume": 387584800,
+        "value": 92245182400,
+        "cats": [
+          "volume",
+          "value"
+        ],
+        "reason": "Volume 387.6M & nilai Rp92.25B — paling liquid, spread kecil.",
+        "guidance": "Pantau open besok untuk konfirmasi arah."
+      }
+    ],
+    "signals": [
+      {
+        "type": "bullish",
+        "icon": "🔥",
+        "code": "PTRO",
+        "text": "Triple intersection — masuk Gainer + Volume + Value sekaligus. Sinyal terkuat."
+      },
+      {
+        "type": "info",
+        "icon": "📈",
+        "code": "GOTO",
+        "text": "Volume king hari ini: 1.40B shares — paling liquid untuk scalp."
+      }
+    ],
+    "warnings": [
+      {
+        "code": "PACK",
+        "change": -9.85,
+        "text": "Turun -9.8% — hindari untuk long, potensi tekanan berlanjut."
+      },
+      {
+        "code": "KREN",
+        "change": -10,
+        "text": "Turun -10.0% — hindari untuk long, potensi tekanan berlanjut."
+      }
+    ],
+    "summary": {
+      "ihsg_close": 5198.4,
+      "ihsg_change": 0.13,
+      "ihsg_high": 5241.207,
+      "ihsg_low": 5193.711,
+      "day_range": 47.5,
+      "is_positive": true,
+      "is_month_end": false,
+      "session_label": "Menjelang Penutupan",
+      "top_gainer": "ECII",
+      "top_gainer_chg": 23.7,
+      "vol_king": "GOTO",
+      "vol_king_vol": "1.40B",
+      "triple_count": 1,
+      "intersection_count": 12
+    }
+  }
 }
