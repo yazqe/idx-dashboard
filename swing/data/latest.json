@@ -1,7 +1,7 @@
 {
-  "updated": "24 December 2026 15:20 WIB",
+  "updated": "24 December 2026 15:25 WIB",
   "date": "24 December 2026",
-  "time": "15:20 WIB",
+  "time": "15:25 WIB",
   "ihsg": {
     "close": 5189.2,
     "change_pct": -0.05,
@@ -10,7 +10,7 @@
     "low": 5189.205,
     "market_open": false,
     "market_state": "CLOSED",
-    "as_of": "24 Dec 2026 15:20 WIB"
+    "as_of": "24 Dec 2026 15:25 WIB"
   },
   "weekly_gainers": [
     {
@@ -78,22 +78,6 @@
       "pct_from_high": -21.5
     },
     {
-      "code": "WIDI",
-      "name": "PT Widiant Jaya Krenindo Tbk",
-      "price": 55,
-      "change_d": 10,
-      "change_1w": 30.95,
-      "change_1m": 161.9,
-      "volume": 303798400,
-      "avg_vol_10d": 42228500,
-      "value": 16708912000,
-      "sector": "Finance",
-      "high_52w": 57,
-      "low_52w": 18,
-      "rel_volume": 25.07,
-      "pct_from_high": -3.5
-    },
-    {
       "code": "GRPM",
       "name": "PT Graha Prima Mentari Tbk",
       "price": 70,
@@ -156,6 +140,22 @@
       "low_52w": 1915,
       "rel_volume": 5.13,
       "pct_from_high": -80.8
+    },
+    {
+      "code": "WIDI",
+      "name": "PT Widiant Jaya Krenindo Tbk",
+      "price": 55,
+      "change_d": 10,
+      "change_1w": 19.57,
+      "change_1m": 120,
+      "volume": 303798400,
+      "avg_vol_10d": 42228500,
+      "value": 16708912000,
+      "sector": "Finance",
+      "high_52w": 57,
+      "low_52w": 18,
+      "rel_volume": 25.07,
+      "pct_from_high": -3.5
     },
     {
       "code": "WGSH",
@@ -354,22 +354,6 @@
       "pct_from_high": -21.5
     },
     {
-      "code": "WIDI",
-      "name": "PT Widiant Jaya Krenindo Tbk",
-      "price": 55,
-      "change_d": 10,
-      "change_1w": 30.95,
-      "change_1m": 161.9,
-      "volume": 303798400,
-      "avg_vol_10d": 42228500,
-      "value": 16708912000,
-      "sector": "Finance",
-      "high_52w": 57,
-      "low_52w": 18,
-      "rel_volume": 25.07,
-      "pct_from_high": -3.5
-    },
-    {
       "code": "GRPM",
       "name": "PT Graha Prima Mentari Tbk",
       "price": 70,
@@ -384,6 +368,22 @@
       "low_52w": 55,
       "rel_volume": 2.23,
       "pct_from_high": -86.7
+    },
+    {
+      "code": "POLA",
+      "name": "PT Pool Advista Finance Tbk",
+      "price": 171,
+      "change_d": 12.5,
+      "change_1w": 23.91,
+      "change_1m": 81.91,
+      "volume": 76444300,
+      "avg_vol_10d": 38813200,
+      "value": 13071975300,
+      "sector": "Finance",
+      "high_52w": 181,
+      "low_52w": 47,
+      "rel_volume": 2.14,
+      "pct_from_high": -5.5
     },
     {
       "code": "PICO",
@@ -424,8 +424,8 @@
       "name": "PT Widiant Jaya Krenindo Tbk",
       "price": 55,
       "change_d": 10,
-      "change_1w": 30.95,
-      "change_1m": 161.9,
+      "change_1w": 19.57,
+      "change_1m": 120,
       "volume": 303798400,
       "avg_vol_10d": 42228500,
       "value": 16708912000,
@@ -635,14 +635,14 @@
         "name": "PT Widiant Jaya Krenindo Tbk",
         "price": 55,
         "change_d": 10,
-        "change_1w": 30.95,
-        "change_1m": 161.9,
+        "change_1w": 19.57,
+        "change_1m": 120,
         "volume": 303798400,
         "rel_volume": 25.07,
         "sector": "Finance",
         "pct_from_high": -3.5,
         "swing_type": "accumulation",
-        "reason": "Akumulasi terdeteksi — volume 25.1x normal. Weekly +30.9%, monthly +161.9%. Smart money kemungkinan masuk posisi.",
+        "reason": "Akumulasi terdeteksi — volume 25.1x normal. Weekly +19.6%, monthly +120.0%. Smart money kemungkinan masuk posisi.",
         "strategy": "Akumulasi bertahap | Hold 2-4 minggu",
         "guidance": "Entry: Rp55 | Target: Rp65 (+15%) | Stop: Rp50 (-8%)"
       },
@@ -717,14 +717,14 @@
         "leader": "VICI"
       },
       {
-        "sector": "Finance",
-        "change_1w": 30.95,
-        "leader": "WIDI"
-      },
-      {
         "sector": "Distribution Services",
         "change_1w": 27.27,
         "leader": "GRPM"
+      },
+      {
+        "sector": "Finance",
+        "change_1w": 23.91,
+        "leader": "POLA"
       }
     ],
     "summary": {
